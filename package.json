@@ -22,9 +22,7 @@
     "homebridge": ">=1.7.0",
     "node": ">=18.0.0"
   },
-  "dependencies": {
-    "amazon-cognito-identity-js": "^6.3.0"
-  },
+  "dependencies": {},
   "devDependencies": {
     "@types/node": "^20.0.0",
     "homebridge": "^1.7.0",
