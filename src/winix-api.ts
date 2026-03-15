@@ -49,6 +49,7 @@ export interface WinixDeviceStatus {
   mode: Mode;
   airflow: Airflow;
   airQuality: AirQuality;
+  airQualityRaw: number;
   plasmawave: string;
   ambientLight: number;
   filterHours: number;
@@ -227,6 +228,7 @@ export class WinixApi {
       mode: (attrs['A03'] as Mode) || Mode.Auto,
       airflow: (attrs['A04'] as Airflow) || Airflow.Low,
       airQuality: (attrs['S07'] as AirQuality) || AirQuality.Good,
+      airQualityRaw: parseInt(attrs['S08'] || '0', 10),
       plasmawave: attrs['A07'] || '0',
       ambientLight: parseInt(attrs['S14'] || '0', 10),
       filterHours: parseInt(attrs['A21'] || '0', 10),

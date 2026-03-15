@@ -67,6 +67,9 @@ export class WinixPurifierAccessory {
     this.airQualityService.getCharacteristic(this.platform.Characteristic.AirQuality)
       .onGet(this.getAirQuality.bind(this));
 
+    this.airQualityService.getCharacteristic(this.platform.Characteristic.PM2_5Density)
+      .onGet(this.getPM25Density.bind(this));
+
     // Filter Maintenance Service
     this.filterService = this.accessory.getService(this.platform.Service.FilterMaintenance)
       || this.accessory.addService(this.platform.Service.FilterMaintenance, `${device.deviceAlias} Filter`);
@@ -139,6 +142,11 @@ export class WinixPurifierAccessory {
       this.platform.Characteristic.AirQuality,
       this.mapAirQuality(status.airQuality),
     );
+
+    this.airQualityService.updateCharacteristic(
+      this.platform.Characteristic.PM2_5Density,
+      status.airQualityRaw,
+    );
   }
 
   // --- Active (Power) ---
@@ -196,6 +204,11 @@ export class WinixPurifierAccessory {
   async getAirQuality(): Promise<CharacteristicValue> {
     const status = await this.getStatus();
     return this.mapAirQuality(status.airQuality);
+  }
+
+  async getPM25Density(): Promise<CharacteristicValue> {
+    const status = await this.getStatus();
+    return status.airQualityRaw;
   }
 
   // --- Filter Maintenance ---
