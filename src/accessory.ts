@@ -37,7 +37,7 @@ export class WinixPurifierAccessory {
     )!;
     this.informationService
       .setCharacteristic(this.platform.Characteristic.Manufacturer, 'Winix')
-      .setCharacteristic(this.platform.Characteristic.Model, device.modelName || 'C545')
+      .setCharacteristic(this.platform.Characteristic.Model, device.modelName || '5510')
       .setCharacteristic(this.platform.Characteristic.SerialNumber, device.mac);
 
     // Air Purifier Service

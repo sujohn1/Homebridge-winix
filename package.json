@@ -1,7 +1,7 @@
 {
-  "name": "homebridge-winix-5502",
+  "name": "homebridge-winix-5510",
   "version": "1.0.0",
-  "description": "Homebridge plugin for the Winix 5500-2 (C545) air purifier with air quality sensor support",
+  "description": "Homebridge plugin for the Winix 5510 air purifier with air quality sensor support",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
@@ -13,8 +13,7 @@
     "winix",
     "air-purifier",
     "air-quality",
-    "c545",
-    "5500-2"
+    "5510"
   ],
   "author": "",
   "license": "MIT",

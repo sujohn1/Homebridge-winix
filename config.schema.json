@@ -2,7 +2,7 @@
   "pluginAlias": "WinixPurifier",
   "pluginType": "platform",
   "singular": true,
-  "headerDisplay": "Homebridge plugin for Winix 5500-2 (C545) air purifiers. Provides air purifier control and air quality sensor data.",
+  "headerDisplay": "Homebridge plugin for Winix 5510 air purifiers. Provides air purifier control and air quality sensor data.",
   "schema": {
     "type": "object",
     "properties": {

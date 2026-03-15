@@ -475,7 +475,7 @@ export class WinixApi {
       deviceId: d.deviceId,
       deviceAlias: d.deviceAlias || 'Winix Purifier',
       mac: d.mac,
-      modelName: d.modelName || 'C545',
+      modelName: d.modelName || '5510',
     }));
   }
 
